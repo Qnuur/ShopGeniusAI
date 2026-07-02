@@ -1,0 +1,12 @@
+Adım 1: Sanal Ortamı Aktif Et (Windows için)
+Terminalde şu an backend klasörünün içindesin. Şu komutu yapıştır ve Enter'a bas:
+
+PowerShell
+.\venv\Scripts\activate
+
+
+Adım 2: Şimdi Tekrar Çalıştır
+Şimdi o sihirli komutu tekrar yazabilirsin:
+
+PowerShell
+uvicorn app.main:app --reload

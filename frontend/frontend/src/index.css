@@ -1,0 +1,82 @@
+/* 1. Tüm elementler için temel sıfırlama (Reset) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Genel Sayfa Yapısı - KARANLIK MOD ZORUNLU */
+html,
+body {
+  height: 100%;
+  width: 100%;
+  /* Beyaz arka planı kökten siliyoruz */
+  background-color: #020617 !important;
+  color: #f8fafc;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  /* Kaydırma çubuklarını modernleştirme */
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+/* 3. Uygulamanın Tam Ortada Durması */
+#root {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 4. Form Elemanları ve Genel Etkileşimler */
+input,
+button,
+textarea,
+select {
+  font-family: inherit;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+/* Linkler */
+a {
+  text-decoration: none;
+  color: #22d3ee;
+  /* Marka rengin olan cyan/mavi */
+  transition: opacity 0.2s;
+}
+
+a:hover {
+  opacity: 0.8;
+  text-decoration: none;
+}
+
+/* Scrollbar Tasarımı (Karanlık temaya uygun) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
